@@ -1,6 +1,23 @@
+# Implementation-of-Logistic-Regression-Using-Gradient-Descent
+
+## AIM:
+To write a program to implement the the Logistic Regression Using Gradient Descent.
+
+## Equipments Required:
+1. Hardware – PCs
+2. Anaconda – Python 3.7 Installation / Jupyter notebook
+
+## Algorithm
+1. Import the data file and import numpy, matplotlib and scipy.
+2. Visulaize the data and define the sigmoid function, cost function and gradient descent.
+3. Plot the decision boundary .
+4. Calculate the y-prediction.
+
+## Program:
+```
 /*
 Program to implement the the Logistic Regression Using Gradient Descent.
-Developed by:DEEPAKK C R
+Developed by: DEEPAKK C R
 RegisterNumber: 212224040059
 */
 
@@ -48,3 +65,17 @@ print("Actual:\n",y.values)
 xnew=np.array([[0,87,0,95,0,2,78,2,0,0,1,0]])
 y_prednew=predict(theta,xnew)
 print("Prdicted Result:",y_prednew)
+```
+
+## Output:
+![image](https://github.com/Saravana-kumar369/-Implementation-of-Logistic-Regression-Using-Gradient-Descent/assets/117925254/20d4f9c8-6b5a-4bda-b13a-a4eaf2903d2a)
+
+![image](https://github.com/Saravana-kumar369/-Implementation-of-Logistic-Regression-Using-Gradient-Descent/assets/117925254/5d17e129-9dbf-4f26-843a-e05ba9803da1)
+
+![image](https://github.com/Saravana-kumar369/-Implementation-of-Logistic-Regression-Using-Gradient-Descent/assets/117925254/0b8af54c-68ae-4b00-883a-6d5a17846012)
+
+
+
+## Result:
+Thus the program to implement the the Logistic Regression Using Gradient Descent is written and verified using python programming.
+
